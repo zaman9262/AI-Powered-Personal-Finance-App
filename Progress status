@@ -3,4 +3,8 @@ checked how its work on my iphone
 checked again using AI agent -cluade
 talked to chatgpt for aws deploy 
 now working with aws-kiro for deploy in aws
-  
+  ✅ Account created
+  ✅ MFA enabled on root
+  ✅ Budgets created
+  ✅ Admin user created with MFA
+  ✅ Logged in as admin
