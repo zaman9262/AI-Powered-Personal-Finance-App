@@ -8,3 +8,9 @@ now working with aws-kiro for deploy in aws
   ✅ Budgets created
   ✅ Admin user created with MFA
   ✅ Logged in as admin
+ IAM role created	✅
+ Security groups configured	✅
+ Lambda function created	✅
+ Code uploaded	✅
+ Environment variables set	✅
+ Lambda test passing	✅
